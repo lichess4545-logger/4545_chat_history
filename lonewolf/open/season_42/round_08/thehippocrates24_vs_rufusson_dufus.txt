@@ -1,0 +1,78 @@
+Lichess game chat log
+Game      : https://lichess.org/wUcNMrDn
+White     : thehippocrates24
+Black     : rufusson_dufus
+Time      : 30+30
+Captured  : 2026-11-28 13:03:10 UTC
+Game ended : 2026-11-28 11:43:00 UTC
+Messages  : 68
+────────────────────────────────────────────────────────────
+
+[10:02:00] rufusson_dufus: uh oh, my opponent is prepared for this sideline. Definitely need new sidelines or play my proper repertoire in the future
+[10:02:46] rufusson_dufus: I don't think I've messed up though with 7....Ne7. The plan is to castle and then play c5
+[10:04:32] rufusson_dufus: I should play much slower. 8....0-0 looked obvious but there was no reason to blitz it out
+[10:06:18] rufusson_dufus: 9....c5 Nf3 Bg4 Ng5 that looks a bit iffy
+[10:06:33] rufusson_dufus: 9....Bf5 looks obvious. I get a potential attack
+[10:06:48] rufusson_dufus: 9....f6 I'm a bit worried that I don't have much
+[10:07:49] rufusson_dufus: 9....Nf5 Nf3 Nc6 Bc2 doesn't look great, and neither 9....Nf5 Nf3 c5 dxc5 bxc5. My bishop is undeveloped
+[10:07:49] rufusson_dufus: the position must be decent after 9....Bf5, maybe -0.1
+[10:10:20] rufusson_dufus: 10....c5 dxc5 bxc5 Nc3 d4 Ne4 I'm not sure I like that
+[10:11:51] rufusson_dufus: On the other hand, 10....Nbc6 looks like I get stuck with a backwards c pawn
+[10:12:52] rufusson_dufus: 10.c5 dxc5 cxd5 Nc3 d4 Ne4 Nbc6 Nd6 looks really bad though
+[10:12:52] rufusson_dufus: my eval after 10.Nf3: +0.4, something went wrong
+[10:14:53] rufusson_dufus: expecting 11.Nc3 Qd7 0-0 Nb4 Bxf5 Qxf5 now, that could be at least something. But my knight on b4 + undefended pawn on c7 are problems...
+[10:17:55] jdannan: What was wrong with Nbd7? Nc6 in front of pawn always looks awkward to me
+[10:20:11] rufusson_dufus: briefly considered 11....Bxd3 Qxd3 Nb4 Qc3 a5, but that doesn't get me closer to playing c5
+[10:21:12] rufusson_dufus: ah but it would work with the knight on c3 I guess
+[10:21:42] rufusson_dufus: 12.Nc3 Bxd3 Qxd3 Nb4 Qd2 c5 that looks pretty reasonable
+[10:25:59] rufusson_dufus: not happy with this position, but didn't like 12....Bxd3 nor 12....Rfc8. My eavl after 12....a6: +0.6
+[10:28:31] rufusson_dufus: ok white's plan is Nd3. I guess I can pull the emergency brake and go 13....Bxd3 Qxd3 Qf5 Qxf5 Nxf5, then it might be roughly equal
+[10:28:46] rufusson_dufus: actually I'm still worse their because of my c pawn, but I probably can manage it
+[10:35:35] rufusson_dufus: 16....Nh6 came with initiative but after 17.h3 I think my knight would have been misplaced
+[10:36:05] rufusson_dufus: 17.Nd3 Nd8 maybe? That looks so passive though
+[10:36:51] rufusson_dufus: yeah this is dreadful :(
+[10:37:51] rufusson_dufus: my eval after 16....Nfe7 +1.0
+[10:39:22] rufusson_dufus: 17.Nd3 Nb4 Rfc1 c6 f5 f6 I guess, that may hold
+[10:42:09] rufusson_dufus: ok this passed pawn is a long-term problem
+[10:42:24] rufusson_dufus: 18....g6 Ne3 I'm not threatening much.
+[10:42:39] rufusson_dufus: but Na5...Nb7...Nd6 could be a good idea, then g6 is a threat
+[10:43:25] rufusson_dufus: my eval after 18....Na5: +0.6, I have a plan now. Maybe even much better if I get to undermine f4
+[10:43:55] rufusson_dufus: hoping for 19.b3? which misses that Nc4 is just an intermediate step towards d6 for my knight
+[10:45:11] rufusson_dufus: I think I want a bathtub formation of the queenside pawns, d5-c6-b6-a5. That would stop knights from entering
+[10:49:43] rufusson_dufus: oh 20.Ne3? I expected 20.Nb4, that looked much scarier
+[10:50:59] rufusson_dufus: also considered 20....c5 to get my pawns rolling, but my knight on a5 is an eternal weakness there, so let's reposition it first
+[10:51:45] rufusson_dufus: white should try 21.g5 immediately, that's time-sensitive
+[10:52:30] rufusson_dufus: my dream here is to get the time for Nd6, then build the bathtub, then Rf8 back
+[10:53:31] rufusson_dufus: my eval after 21....Nd6: -0.2, suddenly better to play for me. Although that might be too optimistic, the computer likely say +0.3 or so
+[10:54:16] rufusson_dufus: my wishlist of moves is c6/a5, and once that's done I can start with g6
+[10:55:17] rufusson_dufus: 22....Ne4 Nd2 that doesn't look so great
+[10:56:17] rufusson_dufus: 22.Rb3 maybe Rab8 ? looks a bit passive, but that's my setup
+[10:59:49] rufusson_dufus: 25.Nd1 allows me to play g6
+[11:02:36] rufusson_dufus: I don't see any useful preparation move for g6, so I guess let's play it
+[11:03:06] rufusson_dufus: ah but the knight on h4 is good for me. I'll just keep everything as is and that knight is out of the game now
+[11:04:22] rufusson_dufus: briefly considered bringing my king to g5, but then always Nf3+ check, so that's a silly idea
+[11:05:08] rufusson_dufus: Ne4 next, maybe on move 27 already, looks like a good improvement
+[11:08:09] rufusson_dufus: I reconsidered, the knight is good on d6. Planning h5 now
+[11:14:43] rufusson_dufus: oh, how about 30....g5 Ng2 h5
+[11:15:13] rufusson_dufus: the downside is that I remove the tension from f5
+[11:16:44] rufusson_dufus: 32.h3 is the only move, not sure what my opponent is thinking about. Hopefully another move!
+[11:18:45] rufusson_dufus: I underestimated 32.h4, but still, this must be good for me, right?
+[11:22:17] rufusson_dufus: 33....Rh6? might have been a blunder, I allow Nxd5 and my rook is misplaced
+[11:32:23] rufusson_dufus: 39.Nxh3 Rcg8 Rxc6 Nxc6 Rxc6 Kf8+ looks good but not sure
+[11:40:28] rufusson_dufus: 45....Nxd4 Rxb3?? Nf3!! and mate is unstoppable
+[11:40:58] rufusson_dufus: oh and 46.Rg3+ Kh2 Nf3+ Kh1 Nf2# is an even bigger threat
+[11:41:44] rufusson_dufus: 46.Rc2 is the only move for white but it's terrible
+[11:42:14] rufusson_dufus: R6c2 was the only move
+[11:46:01] thehippocrates24: Looks like Nh5+ was the real mistake, because I missed Rxg4+
+[11:47:47] thehippocrates24: Also considered Bxf5 in the opening and turns out it would have been right, huh. Because of the eventual king-side expansion I guess
+[11:49:33] rufusson_dufus: yeah I definitely need to review this if I want to play this opening again, never seen 8.f4
+[11:52:34] thehippocrates24: Yeah I prepared that one, well technically in a slightly different line, where you fianchetto the bishop
+[11:53:20] thehippocrates24: Ooft 22. Ne5, that would have been pretty
+[11:53:50] thehippocrates24: Moves like, 22-26 I really floundered, struggled to come up with a good plan
+[11:55:51] thehippocrates24: And while it wasn't a huge evaluation shifter, I think 26. Nh4 was rough, I just started losing all piece harmony
+[11:56:06] thehippocrates24: g5 with some liquidation probably would have been better.
+[11:56:52] thehippocrates24: And Kf3 was just a blunder, I had said to myself earlier that I didn't want to take that square away from my knight
+[11:59:23] thehippocrates24: Oh wow, Rh1 at the end and after Rg8+ Kf4 you can't take the knight because it's checkmate
+[11:59:38] thehippocrates24: That's the type of idea I was going for, just didn't see that specific one, brutal
+[12:00:08] thehippocrates24: Anyways very gg, I enjoyed that one!
+[12:15:01] rufusson_dufus: gg! Sorry only just saw your comments
