@@ -1,0 +1,69 @@
+Lichess game chat log
+Game      : https://lichess.org/dzanj8Gx
+White     : need2studymore
+Black     : ng_life
+Time      : 30+30
+Captured  : 2026-12-05 16:16:08 UTC
+Game ended : 2026-12-05 14:56:08 UTC
+Messages  : 59
+────────────────────────────────────────────────────────────
+
+[13:09:34] ng_life: somehow I scheduled this game for 1 hour too early, I made a mistake and now I need to play on mobile @_@
+[13:13:36] ng_life: 6. bd3 slightly inaccurate, I think be2 is better
+[13:15:52] ng_life: 7. bg5 I don't remember looking at this move, so I'm already out of prep
+[13:16:53] ng_life: I wonder if even 7... e5 dxe nxe is possible here?
+[13:48:27] ng_life: 20. Qf5 finally back on the computer, but this position looks pretty bad. His king is much safer.
+[13:48:58] ng_life: I'd like to play b5 and pawn sac just to open some counter attack, but I can't because bxb5 threatens rd7
+[13:49:43] ng_life: so now looking at 20... rg8 or 20... a6. a6 looks so slow it pains me, but I might have to go that route in lieu of anything better.
+[13:50:59] ng_life: I might need rg8 actually, because if he just plays rxg7 kxg7 rg1+ kh8 Qf4 what do I do
+[13:52:14] ng_life: I played 20... rg8 because I think it's necessary to circumvent mate, but I think bb5 might just win for white anyways
+[13:58:33] ng_life: (21) bd3 or bb5 both look winning for white
+[14:00:34] ng_life: 23. bxf7 now I'm down a pawn but stabalized
+[14:02:51] ng_life: 23. bxf7 is also a little surprising, because I thought infiltrating with rd7 forking the pawns looked better for white
+[14:10:10] ng_life: (26) with his doubled pawns I should have reasonable drawing chances
+[14:15:59] ng_life: (31) we've equalized on the clock
+[14:17:29] ng_life: 32. axb3 choice between c4 or rc7, both look good
+[14:44:31] ng_life: (51) my drawing technique is so, so bad .____.
+[14:56:38] ng_life: @Need2StudyMore my notes are here
+[14:56:38] jcarmody: gg
+[14:56:53] ng_life: I think there should have been some way to draw around move 40 but I screwed it up badly
+[14:57:54] ng_life: trading rooks on b1 was a terrible choice by me
+[14:58:09] ng_life: I think after that I'm just dead
+[14:59:09] ng_life: Also on move 20 I'm pretty sure I'm lost, you let me get some drawing chances with all the trades
+[15:00:10] need2studymore: I couldnt find a way to win at move 20, so i settled for an extra pawn
+[15:00:25] ng_life: I thought bd3 or bb5 looked pretty deadly
+[15:00:55] ng_life: bb5 you threaten rd7 because knight is pinned
+[15:00:55] ng_life: bd3 I think I have to play g6 very weakening
+[15:01:11] need2studymore: i was planning bd3 but i was afraid of g5 then im not sure i still have an attack
+[15:01:57] need2studymore: u would have nf6 guarding h7 square
+[15:02:27] ng_life: I still feel very unsafe there
+[15:03:13] ng_life: In the pawn down end game I think I was drawing at some point when I pushed my queenside majority up but I played very badly
+[15:03:28] need2studymore: i threw away too many games when i was certain i was winning, only to lose. lol. so i settled for a pawn...although i kinda felt its drawish
+[15:03:28] need2studymore: with the opposite colour bishop
+[15:03:43] need2studymore: 1 extra pawn may not be enough
+[15:03:43] ng_life: I think it was probably drawing, but I made many mistakes
+[15:04:28] ng_life: around move 30-40 it looks very drawish, then after I play bh3 and get stuck over there it got bad for me
+[15:04:58] ng_life: I think maybe rh5 rxh2 bh3 already is the wrong plan for black, maybe there's something better
+[15:05:14] need2studymore: i think towards the end you were better....i think i let your pawns push up without doing much of my own.
+[15:05:29] ng_life: I think I was equal, I don't think better
+[15:05:59] ng_life: you have kingside majority but you weren't pushing so the advantage disappeared
+[15:06:59] need2studymore: i wanted to push e4 but i was afraid Bd4 and u get a nice outpost
+[15:07:45] ng_life: yes, I think you can push f4 then f3 first and move the rook so there's no threat when I play bd4
+[15:08:00] ng_life: then e4 is safe and the pawns will roll quickly
+[15:08:30] need2studymore: ya, i was trying to find the time for f4 f3, and next thing i know i was in trouble on queen side. lol
+[15:09:00] ng_life: should we turn on engine to see where I lost the endgame?
+[15:09:00] need2studymore: the pawn storm on queen side was good play
+[15:09:16] need2studymore: sure
+[15:09:16] ng_life: I knew I had to roll immediately to get any drawing chances
+[15:09:46] need2studymore: i think move 40 u have some nasty tactic, i didnt expect g5, was thinking Rb3
+[15:10:31] ng_life: I wanted to play rb3 or rd8 if you ever played kd4 but I didn't see a chance in the game
+[15:11:17] ng_life: so bxf3 in the opening was just terrible
+[15:12:02] ng_life: then in the endgame it says letting the bishop get trapped on h3 was bad, and then I lose with not seeing this bishop g3 move (46)
+[15:13:33] ng_life: I like the engine suggestion of 21. e4
+[15:13:33] ng_life: that is pretty crushing for white, just threatening e5
+[15:14:33] need2studymore: yeah 21. e4 is crazy, but too hard for me to see, my queen is hanging
+[15:15:19] need2studymore: but theres Rgxg8....that would have been beautiful
+[15:16:04] ng_life: yeah that's beautiful
+[15:16:34] ng_life: great game @Need2StudyMore, thank you for analyzing with me <3
+[15:16:34] ng_life: gl in last rounds
+[15:16:50] need2studymore: thanks the same, all the best too
