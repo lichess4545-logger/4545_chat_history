@@ -1,0 +1,53 @@
+Lichess game chat log
+Game      : https://lichess.org/R8BcN4wi
+White     : ng_life
+Black     : youanthe
+Time      : 30+30
+Captured  : 2026-12-09 17:18:13 UTC
+Game ended : 2026-12-09 15:58:12 UTC
+Messages  : 43
+────────────────────────────────────────────────────────────
+
+[14:45:50] ng_life: 25. f4 until now I had to play on mobile, finally made it to the computer
+[14:46:05] ng_life: somehow I got a winning position, although I missed many moves
+[14:46:36] ng_life: e.g. I think 17. f4 was probably better
+[14:52:25] ng_life: looking at 26. nxe6 rxe6 b3 taking advantage of the pin to hopefully kick the knight on d3
+[14:54:27] ng_life: 28. bxc4 now I have nd5 coming and the knight has to move + 3 past pawns
+[15:04:03] ng_life: 28... ne1+! wow, completely missed this, nice tactic!
+[15:04:33] ng_life: I still have great practical chances with the 3 past pawns though
+[15:14:25] ng_life: 33. rxe4 is playing for the draw from him, I'm probably objectively better now with two rooks + xtra pawn
+[15:14:40] ng_life: so now I feel it will be draw or white win, so I will try to win.
+[15:16:41] ng_life: 37... a6 seems like a bad square for the Q, now after 38. g4 I have ideas against his king
+[15:18:27] ng_life: 38... Qd6 rc8+ kg7 rc2c7+ kh6 g5+ kh5 rxh7+ kg4... doesn't quite work
+[15:18:43] ng_life: maybe g5 first?
+[15:58:12] ng_life: @youanthe I have some notes here if you would like to analyze
+[15:59:12] youanthe: Thank you, I will take a look. I wonder if I a chance for perpetual checks
+[15:59:28] ng_life: yes, definitely
+[16:00:13] youanthe: I think early middlegame my Ng4-Ne5 plan was premature
+[16:00:28] ng_life: I thought that was good and made sense
+[16:00:58] ng_life: I think trading the black squared bishop was where you started to go wrong
+[16:00:58] ng_life: your bishop is much stronger than mine
+[16:01:29] ng_life: I think when I played bg5 you could just play nf6 or even f6 and keep your bishop
+[16:01:59] ng_life: then after ne1+ (which I totally missed, great tactic) I think it was probably a draw
+[16:02:44] youanthe: Interesting that Re4 was apparently a blunder. I thought I'm getting 2 pawns for the exchange, I wasn't sure how I could stop all the
+[16:02:44] youanthe: passed pawns otherwise
+[16:03:30] ng_life: the pawns are kind of pinned because my knight is defending both
+[16:03:30] ng_life: so I can't push the past pawns easily
+[16:04:00] ng_life: I thought rxe4 was giving away all of your winning chances, because I think with the rook you could even try to play for the win
+[16:04:15] ng_life: after rxe4 I just thought it was a draw or white could win, so I kept trying to win somehow
+[16:04:46] ng_life: I can't even move the knight to get a discovered attack on your queen, because then you could just play Qxe4 or Qxa4
+[16:05:16] ng_life: all my pieces are sort of frozen in place, I think white is more awkward to play and black is very free, although objectively probably equa
+[16:05:16] ng_life: equal*
+[16:05:46] youanthe: That's interesting
+[16:06:16] youanthe: I was just thinking I had to play Rxe4 before you got in e4-e5
+[16:06:47] ng_life: e5 is risky because it opens the diagonal to my king for your Q to infiltrate
+[16:07:17] ng_life: imagine instead of rxe4 you play Qd3 it becomes very difficult for white to move any pieces
+[16:08:33] ng_life: the engine even suggests just immediately giving away both pawns for nothing to unfreeze white's pieces
+[16:08:33] youanthe: Amazing
+[16:09:03] ng_life: the engine line is Qd3 nd1 Qxe4+ kh2 Qxa4 and the engine says equal because my rooks can go harrass you now but yeah I prefer black
+[16:09:18] youanthe: I was def expecting 17 f4 followed up with e5
+[16:09:33] ng_life: 17. f4 was better yeah
+[16:10:34] ng_life: I missed a lot of stuff the first 20 moves, I was lucky to get a good position anyways
+[16:12:20] ng_life: I think I need to go, but good game and thanks for analyzing with me :)
+[16:12:20] ng_life: gl in final round
+[16:12:50] youanthe: same to you
