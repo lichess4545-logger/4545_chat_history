@@ -1,0 +1,103 @@
+Lichess game chat log
+Game      : https://lichess.org/hGR6SIZX
+White     : horsenight57
+Black     : rufusson_dufus
+Time      : 30+30
+Captured  : 2026-12-09 01:10:23 UTC
+Game ended : 2026-12-08 23:50:08 UTC
+Messages  : 93
+────────────────────────────────────────────────────────────
+
+[22:02:27] rufusson_dufus: no idea about 4.Qb3. Mmm, Qe7 doesn't look so bad. a5 also reasonable
+[22:04:13] rufusson_dufus: oh my, did I hang 7.Qg3 ? mmm, but that must be sus, right?
+[22:05:44] rufusson_dufus: 7.Qg3 0-0 Qxc7 Nc6 e3 Na5 mmm, looks alright. Maybe Ba6 too, then Rfc8 next. Yeah I have compensation there
+[22:09:16] inter-temporal: (6...Nf6) would be a huge development advantage for black
+[22:10:01] rufusson_dufus: 7.e3 doesn't look so scary, maybe even a mistake
+[22:10:32] inter-temporal: (7.e3) apparently 7.Nf3 was book Bb7 and then 8.e3
+[22:11:47] rufusson_dufus: I'm going to castle short eventually, but I think I should get my queenside in order, also discouraging early g/h pawn storms
+[22:13:03] rufusson_dufus: 9.Be2 looks passive, expected Bd3 to point at h7
+[22:13:34] rufusson_dufus: maybe playing a bit too quick, but I feel I obviously want all pawns on dark squares
+[22:14:19] inter-temporal: (11.b3)  was back in book for English with 11.b4
+[22:15:20] inter-temporal: (12.Bb2) lol, transposed back to book again
+[22:15:35] rufusson_dufus: 11....Nc6 I didn't like there that d5 came with tempo
+[22:16:07] rufusson_dufus: 12....Ne4 followed by f5...f4, maybe a rook lift, looks almost obvious now
+[22:16:52] rufusson_dufus: I should take some time here. Instead of 13....f5 I can also go 13....e5, completely different plan
+[22:17:54] rufusson_dufus: 13....e5 doesn't threaten exd4 though, so white can just put a rook on d1
+[22:18:55] rufusson_dufus: my eval after 13....f5: +0.5, not the greatest opening on my part
+[22:19:40] inter-temporal: (13...f5) games show white wants to prepare f3
+[22:20:26] rufusson_dufus: 10....c5? was a mistake for sure
+[22:22:12] flixbus3001: Hey
+[22:22:57] rufusson_dufus: I think my best bet is to seek dynamic play on the kingside. Either f4 or g5 next
+[22:25:44] rufusson_dufus: 14....f4 Bd3 Ng5 that looks brittle, mmm
+[22:26:29] rufusson_dufus: I could plan Qf7...Qg6 but then d7 is undefended
+[22:26:59] rufusson_dufus: 14....Ndf6 I'm not sure about, but it allows me to move the queen, and closes the long diagonal
+[22:28:00] rufusson_dufus: my knight on e4 is never trapped, I have cxd4. If a piece takes back c5 is free. If cxd4 exd4 then d5 and d6 is a square for the knight
+[22:30:01] rufusson_dufus: my eval after 14.....Ndf6: +0.6, white has the bishop pair, I have two backwards pawns and little to show for it
+[22:31:02] rufusson_dufus: 15....cxd4 Bxd4 e5 maybe? but then my knight on e4 is pinned to the pawn on f5.
+[22:31:17] rufusson_dufus: ah but that's probably too dangerous to take for white, at least for now
+[22:32:18] rufusson_dufus: if 16.exd4? then d5! and I'm fine
+[22:32:48] rufusson_dufus: although I guess I just put all my pawns on light squares smh
+[22:34:04] rufusson_dufus: 17.b4? dxc4 Bxc4 Bd5!
+[22:34:49] rufusson_dufus: 17....Nd6 c5, that does not look in my interest
+[22:35:19] rufusson_dufus: this transformation feels good for me
+[22:36:05] rufusson_dufus: temped to just play 18....Rac8
+[22:37:36] rufusson_dufus: 19....Nd7 maybe? that knight is useless anyway
+[22:40:07] rufusson_dufus: Rfe8 next for sure, allowing Nf8 in emergencies, and over-protecting e6
+[22:42:23] rufusson_dufus: definitely got the worse pawn structure here after 21....Rfe8, +0.6
+[22:43:24] rufusson_dufus: how about 22....Ba6? I would love to trade my bishop for the knight
+[22:43:39] rufusson_dufus: 22....Ba6 Nf4 Bxf1 Rxf1 Qh5 looks interesting
+[22:44:10] rufusson_dufus: wait, 22....Ba6 Ne5!!
+[22:45:10] rufusson_dufus: not sure about my position. Nf8 is very defensive, but it allows Ba6
+[22:45:10] rufusson_dufus: but probably 23.Nf4 or something like that?
+[22:47:11] rufusson_dufus: oh I overlooked just 23.b5!
+[22:47:11] rufusson_dufus: mm, this looks atrocious, +1.5 or so
+[22:47:57] rufusson_dufus: 23....Rc7 at least me bishop doesn't get locked out
+[22:49:13] rufusson_dufus: for now I'm stuck in defending mode, but if I ever have time I should immediately go g5, start a kingside attack
+[22:49:43] rufusson_dufus: 25.Nf4 I must go Rd8 to prevent Nxd5
+[22:50:43] rufusson_dufus: Qh6...Ng6 could be one idea of active play
+[22:52:29] rufusson_dufus: candidates on move 25: Ng6, Qh6, Qg6, Rd8
+[22:54:31] rufusson_dufus: 26....f4 to get at least some pawns on dark squares. My eval is still +1.2 or so, white seems much better
+[22:55:31] rufusson_dufus: wishlist of moves to play: Rf7, Rd8, Nh4
+[22:57:32] rufusson_dufus: it must be lost here, but maybe I can find something. h5 next?
+[22:59:49] jdannan: Didn’t h4 just win a piece?
+[23:00:04] rufusson_dufus: 29....Rc7 to give my knight a square after h4. Looks terrible still
+[23:01:20] rufusson_dufus: 30....Nf7 ... Nd6/g5 is my current plan
+[23:03:21] rufusson_dufus: g5...h6 is a good structure. The one advantage of my rook on c7 is that I can slide over
+[23:03:36] rufusson_dufus: I don't understand 31....Bb2 at all, just seems extremely slow?
+[23:04:21] rufusson_dufus: maybe playing a bit too quick here.
+[23:04:37] rufusson_dufus: My eval after 32....Nd6: +0.8, white misplayed this
+[23:08:09] rufusson_dufus: I was hesitant about 33....Nf5 at first because my knight might  get trapped on e3. But that takes a long time an I think I get counterplay
+[23:09:40] rufusson_dufus: white should probably sac the exchange with 36.Rxe3, but then I have something in hand
+[23:11:41] rufusson_dufus: 36.Bc1 my plan was  Qxd4 Bxe3 Qxd3. I win a pawn for even weaker dark squares
+[23:12:57] rufusson_dufus: my rook on d8 should move, it doesn't do anything
+[23:14:27] rufusson_dufus: very hard not to play 36....Qxd4 here
+[23:15:43] rufusson_dufus: oh darn I overlooked 37....Qxd3 Bxb6 axb6 Qxb6. Mmm
+[23:16:59] inter-temporal: (37...fxe3) good catch
+[23:17:14] rufusson_dufus: my eval after 37....fxe3: +1.0. Still terrible but at least the light squares are safe squares now for my king.
+[23:20:16] inter-temporal: (39.Rxe3) white is playing very well!
+[23:20:46] rufusson_dufus: oh I am blind. I figured I should move the h pawn because my king was bound to it. Forgetting  that my c7 rook defends it!
+[23:22:32] rufusson_dufus: Rf6 next and I get rid of these nasty Rxe6 exchange sacs
+[23:23:02] rufusson_dufus: 42....Rf4 is also a plan in general
+[23:24:18] inter-temporal: (42.Ra1) a-file! wow. white's game has been a sample of a bunch of effective plans
+[23:25:04] inter-temporal: (42.Ra1) first kicking Ne4 with f3; then advance Q-side majority making a passer; then trade off Black's K-side attack
+[23:25:04] rufusson_dufus: 42....a5 bxa6 Rxc6 Bb5 Rd6 is that playable? Probably not
+[23:27:35] rufusson_dufus: if 44.Re3 or Ke3 then 44....Rb4 looks like some play
+[23:28:06] rufusson_dufus: with a rook on the b file I can just go a5 bxa5
+[23:28:36] inter-temporal: (44...Rb4) maybe 42.Ra1 was too soon
+[23:32:41] rufusson_dufus: If I allow axb6 axb6 Ra8 my bishop is trapped
+[23:34:27] rufusson_dufus: I want to provoke 50.h4 here, to get g3 cleared for my rook
+[23:35:43] inter-temporal: (50.h4) oof
+[23:35:58] inter-temporal: (51.gxf4) i thought Be2, but both sides trying to win probably
+[23:37:44] rufusson_dufus: 51....Rg3+ Kd4 Rb4+ Kc3 Rxf4 looks good at first sight
+[23:37:59] rufusson_dufus: can't find anything wrong with it
+[23:38:15] rufusson_dufus: I mean, look scary, but I have so much play, rook on e5 is hanging, bishop is pinned
+[23:41:18] rufusson_dufus: I have 55....Kg6, or should I go straight for the b pawn with 56....Rb3 ?
+[23:43:19] rufusson_dufus: not sure in the end, both looked reasonable
+[23:46:51] rufusson_dufus: 58....Rfb4 Rxc8 Rxb5+ Kd6 doesn't look better than draw, so I guess I take the perpetual
+[23:47:37] flixbus3001: Very good Rufus :)
+[23:47:52] bagusbudii: Go Rufus
+[23:48:52] rufusson_dufus: I had hoped for more, but I don't see it.
+[23:49:23] rufusson_dufus: 60....Rfb4 Rxc8 Rxb5+ Kd6 that looks pretty much lost, I can't sustainably stop the c pawn and I'm losing h+e
+[23:50:53] flixbus3001: Strong Rufus :)
+[23:51:24] flixbus3001: I learn new things :)
+[23:54:10] inter-temporal: gg
