@@ -1,0 +1,56 @@
+Lichess game chat log
+Game      : https://lichess.org/qoyZO8GG
+White     : analogue_man
+Black     : antazhi8
+Time      : 30+30
+Captured  : 2026-12-12 23:41:26 UTC
+Game ended : 2026-12-12 22:21:21 UTC
+Messages  : 46
+────────────────────────────────────────────────────────────
+
+[22:03:05] inter-temporal: (16.b3) tactics everywhere
+[22:03:20] inter-temporal: (25...Bb4) i really like this opening, for black.
+[22:03:50] inter-temporal: (25...Bb4) it takes a bit of study at first, but then it's great
+[22:05:07] inter-temporal: (26.Qe2) white players should not be expecting a fried liver. lol
+[22:06:08] inter-temporal: (26.Qe2) i still wanna be brave enough to play the Traxler
+[22:06:08] pineapplechiffoncake: I saw this player, about my level crushing with engine perfect play in this opening. thought a cheater at first, but
+[22:06:23] pineapplechiffoncake: looked at their history and realized they were just a specialist
+[22:06:23] inter-temporal: (26.Qe2) with black?
+[22:06:38] pineapplechiffoncake: seemed to know every single line in for both black and white in this opening
+[22:06:38] inter-temporal: (26.Qe2) ah.
+[22:06:38] pineapplechiffoncake: won all of those games, lost everything else!
+[22:07:09] inter-temporal: (26.Qe2) i wouldn't play into this with white.
+[22:07:24] inter-temporal: (26.Qe2) look at the back-rank festival. white never gets good development
+[22:14:30] inter-temporal: (26.Qe2) until after they give some material back (or lose some material)
+[22:16:02] inter-temporal: (28.Bc4) here white has strong defense of f2!
+[22:17:33] inter-temporal: (28...Bb4) the "back rank festival" was at moves 21-maybe now
+[22:18:18] inter-temporal: (28...Bb4) maybe black aims to trade white's Ne4 with Nc6
+[22:18:34] inter-temporal: (29.Ne3) or Nc5
+[22:21:21] inter-temporal: uhoh
+[22:21:36] inter-temporal: lichess time gambit?
+[22:21:51] inter-temporal: screen froze?
+[22:22:06] antazhi8: didn't know what to play against Nf5
+[22:22:22] inter-temporal: oh noooo.
+[22:22:37] pineapplechiffoncake: gg
+[22:22:52] inter-temporal: white turned it around somewhere
+[22:22:52] antazhi8: complicated game
+[22:24:40] analogue_man: yes, honestly if I had known you were going to play the two knights I probably would have chosen something else!
+[22:25:10] analogue_man: Difficult man to prepare for because you play everything!
+[22:25:41] inter-temporal: 16.b3 is interesting. what did you think about 16...Nb4 there?
+[22:26:41] antazhi8: oh so you didn't prepare this?
+[22:26:57] analogue_man: I know it's book at least up to my Bf1, after that less sure
+[22:28:58] analogue_man: Very surprised that Bb4 changed the evaluation so drastically
+[22:29:14] antazhi8: hmm, I don't think 8...h6 is the book move though
+[22:29:29] antazhi8: Nd5
+[22:30:30] antazhi8: had to keep my bishop on e1, weird position
+[22:30:45] antazhi8: underestimated Ne3 though so makes sense
+[22:31:30] analogue_man: Machine liked C3 better than my giving up the exchange but I thought the positions after those exchanges were clearly better for you
+[22:33:02] analogue_man: 8...h6 is a line for sure because I remember looking at it previously
+[22:34:18] analogue_man: I think 16...Nb4 just Na3 if memory serves?
+[22:34:18] antazhi8: i miscalculated that line, leads to a queen sac which is crazy
+[22:39:52] antazhi8: hmm this line seems all speculative for Black, not sure what the merits are
+[22:40:23] antazhi8: I guess 14...Qf6 was a bad move
+[22:40:38] analogue_man: 18 Rae8, do not know why I simply didn't take the knight - pretty bad double miss!
+[22:41:39] antazhi8: yes
+[22:42:40] analogue_man: Anyway, thanks again, good luck with your final round
+[22:42:55] antazhi8: thanks, you too, going to take final round off
