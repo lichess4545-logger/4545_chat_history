@@ -1,0 +1,18 @@
+Lichess game chat log
+Game      : https://lichess.org/z8gqzguX
+White     : thetchigorindefense
+Black     : ricorat
+Time      : 30+30
+Captured  : 2026-12-12 01:06:22 UTC
+Game ended : 2026-12-11 23:46:19 UTC
+Messages  : 8
+────────────────────────────────────────────────────────────
+
+[23:46:49] ricorat: I underestimated the pawn sac
+[23:49:21] thetchigorindefense: I thought I overestimated it at first, then once I got to the position after g6 I changed my mind
+[23:49:36] thetchigorindefense: I'm going to do the computer analysis if that is OK
+[00:05:48] ricorat: It was pretty ibteresting
+[00:06:04] ricorat: I have seen similar ideas in this line but really underestimated how annoying it is here
+[00:09:52] ricorat: After Ne6 I was thinking of maybe giving up the exchange with Bd6
+[00:26:35] thetchigorindefense: seems like a reasonable idea but of course the engine is not impressed :-)
+[00:27:20] thetchigorindefense: I guess with a rook gone it becomes hard for you to contest the e-file
