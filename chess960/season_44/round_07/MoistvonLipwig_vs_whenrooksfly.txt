@@ -1,0 +1,48 @@
+Lichess game chat log
+Game      : https://lichess.org/wTt4IkSh
+White     : moistvonlipwig
+Black     : whenrooksfly
+Time      : 20+20
+Captured  : 2026-12-12 20:42:14 UTC
+Game ended : 2026-12-12 19:22:14 UTC
+Messages  : 38
+────────────────────────────────────────────────────────────
+
+[18:23:58] whenrooksfly: 2.. White's moves are too reasonable to not copy
+[18:24:13] whenrooksfly: 3. except for this one of course
+[18:31:03] moistvonlipwig: strangely quiet position after the B trades; not sure what the plans are here
+[18:38:40] moistvonlipwig: my Q on g1 is slightly misplaced. The g file seems kind of irrelevant
+[18:44:15] moistvonlipwig: 12.Nf4 hints at Nh5, but Rg8 Nh5 Qh8 doesn't gain much; now I can double on the g file, and if ever e5, my Q on g2 looks towards d5
+[19:09:48] whenrooksfly: 23.. There was a pretty cool line with Ne4 Nxg6 Nxg5 Nxh8 Nxf3 Nxf7 Nxh2 Nd8+ but Black doesn't have to do that
+[19:10:19] whenrooksfly: 23.. I am lucky I have Rh7 first since Ne4/Ng4 Rg7 stuff would not be pleasant
+[19:23:30] moistvonlipwig: Curious game; very dry at first, but not at the end
+[19:23:30] whenrooksfly: 10..Qg7 is probably wasting time, Qh6 is better I think. I was delusionally trying to control the g-file before you.
+[19:23:45] moistvonlipwig: Would have been quite a self-afflicted loss, but somehow I escaped
+[19:23:45] whenrooksfly: Yeah, the ending was kind of nerve-wracking
+[19:24:00] moistvonlipwig: In the end, not enough time to think things through
+[19:24:31] moistvonlipwig: I guess Rh7 f4+ and I lose
+[19:25:01] whenrooksfly: yeah, I have Ng5-Ne4 and there is even Rd2 mate ideas or smth
+[19:25:31] moistvonlipwig: I wasn't sure how things go if you run to g5 and h6; I get the e6 pawn but your f pawn is running too
+[19:25:47] moistvonlipwig: But I guess given the tournament situation, there's no need for you to risk it
+[19:26:17] whenrooksfly: I thought after 26.. Rh3 Rg3 it actually looks a little unpleasant for Black
+[19:26:32] whenrooksfly: since I don't think taking on g3 is a good practical decision
+[19:27:03] whenrooksfly: at first glance*
+[19:27:03] moistvonlipwig: Yes, edge passed pawn usually good against the knight
+[19:27:18] whenrooksfly: did you look at 29. Ke3?
+[19:27:48] moistvonlipwig: Not seriously; I thought low on time the counter play looks promising
+[19:28:18] moistvonlipwig: But yes, if you hadn't given me the chance to play Ne5+ with check, that would have been on the cards
+[19:28:34] moistvonlipwig: like, after Kd6 instead of Kd7
+[19:29:19] whenrooksfly: wouldn't it still work? Kd6 Ne5 Rxh2 Rg7 and there is Rd7# ideas
+[19:30:50] whenrooksfly: maybe way back 24.. Kc7 is a better way to play
+[19:31:05] moistvonlipwig: but Ne5 f6?
+[19:31:20] moistvonlipwig: Gotta grab food; though I'll be back later
+[19:31:20] whenrooksfly: ah you're right
+[19:31:36] whenrooksfly: nw, thanks for the game!
+[19:33:52] whenrooksfly: going to put additional notes so you can look at them async
+[19:34:07] whenrooksfly: I wanted 13.. Nc6 but 14. c4 and it is uncomfortable for Black
+[19:35:23] whenrooksfly: was calculating 22. Ne5 but it doesn't work because of Nxe5 dxe5 Ng4
+[19:37:09] whenrooksfly: 29. Ke3 Rxg3 30. fxg3 Ng6 31. h4 Ke7 32. h5 Nf8 33. Kf4 f6 and I think Black is ok (maybe winning)
+[19:39:25] whenrooksfly: 26.. Ng6 also looks easier to play than what I chose in the game on low time
+[19:39:40] whenrooksfly: not sure but what I chose is probably objectively sound but not a great decision playing on increment
+[19:49:17] moistvonlipwig: I was wondering whether you'd use the fact that my queen is on g1 to play c5 or so, at an opportune moment
+[19:49:17] moistvonlipwig: But then you moved your queen over as well
