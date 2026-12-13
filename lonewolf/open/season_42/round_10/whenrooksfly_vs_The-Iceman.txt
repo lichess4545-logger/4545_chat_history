@@ -1,0 +1,97 @@
+Lichess game chat log
+Game      : https://lichess.org/0u3rlMkT
+White     : whenrooksfly
+Black     : the-iceman
+Time      : 30+30
+Captured  : 2026-12-13 20:50:17 UTC
+Game ended : 2026-12-13 19:30:02 UTC
+Messages  : 87
+────────────────────────────────────────────────────────────
+
+[18:04:39] the-iceman: Expecting some sort of Jobava
+[18:04:39] whenrooksfly: 1. I only prepared against the 3..c6 system so please please please play it
+[18:04:39] whenrooksfly: 4. expecting the g4-h4 stuff followed by h5 and Nfd7
+[18:04:39] the-iceman: This position is always really fascinating
+[18:04:39] the-iceman: I'm used to 9. Bd3 here which I love facing
+[18:04:39] whenrooksfly: 9. I have only one game in this line with 9. Qd2 so hopefully Black is less prepared.
+[18:04:39] whenrooksfly: 9. This is the case because I am a lazy dog sometimes when it comes to prep so I will just not play what I have looked at before.
+[18:04:39] the-iceman: I did look at Qd2 briefly before the game but honestly prepping for this game was impossible so i gave up
+[18:04:39] the-iceman: It's just such a crazy position. Anybody's game
+[18:06:11] the-iceman: 10. Bh2 i did not look at. Makes sense though, white wants knights on f4 and g3
+[18:06:26] the-iceman: I'm not sure if i want to go for b5 Nb6 Nc4 plans or c5 plans yet
+[18:07:13] the-iceman: Well now that he castled, b5 Nb6 is much more tempting (11)
+[18:07:43] whenrooksfly: 11. only line I looked at here iirc was c5 Nh3 Nc6 Nf4 and then I think its still even
+[18:07:43] whenrooksfly: 11.. so this is new
+[18:12:18] the-iceman: I guess this b5 idea came as a surprise (11)
+[18:14:20] whenrooksfly: 12.. b4 Ne2 is the intention. Na4 Qa5 b3 Nb6 loses and Nb1 Qa5 also loses.
+[18:15:06] whenrooksfly: 12. pretty sure I need to get the bishop on g6 off the board asap
+[18:16:07] the-iceman: 12...Nb6 Nf4 b4 seems very problematic for him to me. Nc4 to come. Maybe
+[18:16:22] the-iceman: 12...Nb6 Nf4 Nc4 Bxc4 bxc4 also very tempting for me
+[18:17:23] the-iceman: This position is extremely interesting but i really prefer the version without LSBs lol
+[18:18:09] the-iceman: I wonder what white should do about b4 next (12)
+[18:20:11] the-iceman: Hmmm maybe he has 13...b4 Nxg6 followed by Qd3 when I hit him with Nc4
+[18:20:41] the-iceman: But f3 is hanging, so that doesn't appear to work well
+[18:29:37] whenrooksfly: 14. Nxg6 fxg6 Nc4 Qd3 Rxf3 Qxg6 Rxe3 Nf4 and I think? I am better
+[18:30:07] whenrooksfly: 14. Nxg6 fxg6 Ne2 Nc4 Qd3 Qa5 Kb1 Rxf3 Qxg6 Rxe3 and then
+[18:30:38] whenrooksfly: 14. not Nf4 because of Nd2+, but Bf4
+[18:31:08] whenrooksfly: 14. I almost typed out the analysis in the non-spectator chat btw, that would not have been ideal
+[18:32:09] the-iceman: This position I do not believe for white but I also thought it was best (15)
+[18:32:25] the-iceman: No idea how to proceed. 15. Rxf3 or Nc4 look like the obvious moves
+[18:32:55] whenrooksfly: actually, instead of Bf4 I think Qe8+ probably just wins instead
+[18:32:55] the-iceman: An exchange sac for the knight on f3 also makes lots of sense when the time comes
+[18:42:34] the-iceman: I have no clue what's happening here
+[18:42:34] the-iceman: On 16
+[18:42:34] the-iceman: Either I win or i lose lol
+[18:43:35] the-iceman: I miscalculated
+[18:44:05] the-iceman: I missed some details with Rxe3 Nf4
+[18:45:06] the-iceman: Oh Qxh5 g6 also a problem. Wow this was a bad blunder
+[18:45:37] the-iceman: I guess I have to try Qa5 right now
+[18:45:52] the-iceman: Hm maybe that's not so simple for him
+[18:46:53] the-iceman: Oh lol I don't have anything there nvm
+[18:46:53] the-iceman: But maybe still have to try it
+[18:46:53] whenrooksfly: 17.. Qa5 Kb1 Rxe3 and Qe8+ Bf8 Bd6 does not win because the knight on c4 covers d6
+[18:48:55] whenrooksfly: 18.. I am a moron, taking on e6 was with check
+[18:49:10] the-iceman: Maybe this isn't so simple for him (18)
+[18:49:25] the-iceman: Still looking for a threat though, i dont think i have one somehow
+[18:50:11] the-iceman: Maybe b3 and Nd2+ is my threat actually
+[18:52:12] the-iceman: Maybe Nxb2 is some sort of threat too but i dont think its immediate enough
+[18:52:27] the-iceman: Since Qe8 Bf8 Bd6 is lights out
+[18:55:00] the-iceman: I feel like 19. Nc1 is a problem for me
+[18:55:15] the-iceman: I don't think i have anything fast enough to deal with Bd3
+[18:55:15] the-iceman: Ugh he plays it
+[18:56:31] whenrooksfly: 19. maybe this is good still but pretty bad time management practices on my part. I think with the other move order of Nc4 Qd3 Qa5
+[18:56:46] whenrooksfly: I don't get the option of Qxe6+ but I should have looked at it in more detail
+[18:58:03] whenrooksfly: 19. It is hard to stop Bd3, Rf1 stuff for Black though. Nd7 Bd3 Nf8 Qxh5 looks winning.
+[18:59:34] the-iceman: I have to try something here
+[18:59:49] the-iceman: After Qe8 I try Kh7 I think
+[19:00:04] the-iceman: That's the plan
+[19:00:35] the-iceman: Hm I think that loses
+[19:00:35] the-iceman: Actually. Like instantly for me
+[19:01:20] the-iceman: Wait, Qe8 Bf8 Bd6 Nxd1 maybe and I'm not mated. maybe
+[19:02:21] the-iceman: Wait i need my bishop, that's why i was trying Kh7 lol
+[19:06:09] whenrooksfly: 21. I was panicking a bit after 19..Nxb2 since it was unexpected but I don't see anything here for Black
+[19:14:32] whenrooksfly: 24. Qd2!!!! Rxc1+
+[19:19:37] the-iceman: I will be down a rook but at least he is passive. I have some practical chances kinda (25)
+[19:19:52] the-iceman: I really need him to use a lot of time though.
+[19:24:11] the-iceman: 31. Rxd5 is not a move i owuld like to see
+[19:24:42] the-iceman: That one too
+[19:25:28] the-iceman: Will be resigning soon, kind of just playing moves out of momentum
+[19:26:13] the-iceman: Again Rxd5 not a move I want to see I think (32)
+[19:26:13] the-iceman: Not like i can do anything to stop it though
+[19:29:47] the-iceman: Alright the tricks are over, nothing left.
+[19:31:33] whenrooksfly: I can't go Qe8+ Bf8 Bd6 because of Nd7!
+[19:31:33] the-iceman: Hmm b4 did not work at all.
+[19:31:48] whenrooksfly: I agree with you that the position doesn't make sense
+[19:32:04] the-iceman: Wow I missed Nd7, thats clever.
+[19:33:05] whenrooksfly: 13..Nc4 Bxc4 bxc4 e4 and then my plan was Qe3 and then maybe Kd2 if I need to evacuate
+[19:33:50] the-iceman: Yeah I was a little torn between Nc4 and b4 but visually I thought it looked very strong but your attack was way faster than I had evaluated
+[19:34:36] the-iceman: But I quickly realized I have zero threats anywhere.
+[19:42:27] the-iceman: I'm really surprised by the sheer number of moves white has to be completely winning
+[19:42:42] the-iceman: I thought it would be much more complicated than it was
+[19:44:59] whenrooksfly: That's what I thought at first, I just thought I was slightly faster in the position after 18. Kb1 Rxe3
+[19:47:16] the-iceman: i saw this position from a distance and thought I probably had some tactic to crash through but when we got to it i realized theres nothing
+[19:53:06] whenrooksfly: No perpetual with Nd2+ either since Nd2+ Kc1 Nc4 Bxc4, although I was looking at it during the game
+[19:53:51] whenrooksfly: with a little concern after 19. Nf4*
+[19:57:24] the-iceman: Yeah, I looked at Nd2 at various points in my calculation but it never led to anything
+[19:57:39] the-iceman: Well very good game, you played great. I've got to go. Good luck next round!
+[19:58:10] whenrooksfly: Thanks for the game and good luck in your last round! This was probably the most fun game I've had this season.
