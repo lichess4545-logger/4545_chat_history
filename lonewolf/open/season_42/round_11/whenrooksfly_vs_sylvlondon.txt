@@ -1,0 +1,92 @@
+Lichess game chat log
+Game      : https://lichess.org/WytS1ufm
+White     : whenrooksfly
+Black     : sylvlondon
+Time      : 30+30
+Captured  : 2026-12-17 21:18:04 UTC
+Game ended : 2026-12-17 19:57:58 UTC
+Messages  : 82
+────────────────────────────────────────────────────────────
+
+[19:01:43] whenrooksfly: 4. I don't think we will get a quick draw but who knows
+[19:02:44] whenrooksfly: 8.. yep
+[19:04:00] whenrooksfly: 11. In some blitz games I have seen the idea of c5!!!! here to pressure the dark squares
+[19:04:46] whenrooksfly: 11. I think this is the best version of this Bxa6 position with White since h4 has not been played yet
+[19:05:31] inter-temporal: (11.b3) oh come on. playing the london against sylvlondon. lol
+[19:08:49] inter-temporal: (12.Nge2) somehow black has a great score against the 2.Bf4 move order
+[19:09:20] inter-temporal: (12.Nge2) but not the 2.Nc3 move order. odd stat
+[19:10:05] whenrooksfly: I was going to give some alternate lines for the opening but it is probably best not to highlight what I think is the most challenging
+[19:10:20] whenrooksfly: for everyone to see when I haven't played it yet iirc
+[19:11:06] whenrooksfly: (in the early opening around move 4)
+[19:13:08] inter-temporal: (12...Ne4) mysterious. we get just a clue
+[19:14:09] inter-temporal: (12...Ne4) clearly not 4.Qd2 and 0-0-0 since that secret is out. lol
+[19:15:10] inter-temporal: (12...Ne4) like, shutting the born door after the Horse escaped
+[19:17:11] inter-temporal: (14...Kxg7) [barn]
+[19:18:27] inter-temporal: (15.Na4) isn't white better for just the obvious reasons? or is there some hidden dynamic potential for black
+[19:19:13] whenrooksfly: 15. I should clarify my opening choice since it seems weird to play for a draw
+[19:19:43] inter-temporal: (15...Qd6) do explain. why repeat?
+[19:19:43] whenrooksfly: 15. I didn't sleep well plus I am moving soon so less energy than normal
+[19:19:59] inter-temporal: (15...Qd6) oof. moving sucks ass
+[19:23:16] whenrooksfly: 16. Looking at a kind of weird e5 dxe5 Rxe5 Qd4 Rb4 and then either Qc3/Qc5
+[19:23:46] whenrooksfly: 16. or I can take on a7 that I just saw would be hanging in that line
+[19:24:32] inter-temporal: (16...e5) queen double attack. apparently the most frequent double attack
+[19:25:18] inter-temporal: (16...e5) putting the Q in siberia though... while black's Rooks fly to the K-side
+[19:37:12] whenrooksfly: 17.. Qxe5 Qd4 Qxd4 exd4 Re2 Rfe1?! Rxc2 Re8 is barely fine for me I think
+[19:37:42] whenrooksfly: 17.. Qxe5 Qd4 Qxd4 exd4 Re2 c3 Bf5 Rfe1 Rbe8 Kf1!!!! Rxe1+ Rxe1 Bd3+ ouchie
+[19:39:14] whenrooksfly: 17.. actually, scratch that first line. There is Rd2 and I lose too many pawns (oops!)
+[19:42:47] grzybozbur: so who's better and why?
+[19:45:03] whenrooksfly: 19. couldn't see anything better but now I will be tortured along the 2nd rank for a bit I think
+[19:45:03] grzybozbur: also, why did white trade queens?
+[19:45:49] inter-temporal: (19.exd4) white has better pawn structure for endgame
+[19:46:04] inter-temporal: (19.exd4) and white has c5 square for N.
+[19:46:04] grzybozbur: but he decided to worsen it?
+[19:46:19] inter-temporal: (19.exd4) white? how so?
+[19:46:49] grzybozbur: d5 is much stronger now
+[19:47:20] grzybozbur: and queen was a great piece to attack all black weak pawns at the same time
+[19:47:50] inter-temporal: (19...Bf5) probagbly wans't really aiming at d5, which is easy to defend. idk
+[19:48:21] grzybozbur: also e file is now up for grabs, while before white had a d file and black nothing
+[19:49:22] grzybozbur: i don't know, but i'd probably not consider qd4 at all
+[19:49:37] inter-temporal: (20.c3) the d-pawn was mobile before, which might have benefitted black
+[19:50:07] grzybozbur: that's true
+[19:50:22] inter-temporal: (20.c3) and it seemed like black had quicker access to K-side with Q, R, and lsb. maybe
+[19:50:37] whenrooksfly: 20. might have a Re1-Re3 idea or smth
+[19:54:41] inter-temporal: (21...a5) the irony never stops. first, play the london against slvlondon, who makes his rooks fly against whenrooksfly
+[19:55:57] inter-temporal: (23.Kf1) i think this is what white had in mind with the Q-trade
+[19:56:27] grzybozbur: ok, now white definitely better
+[19:56:58] whenrooksfly: 23. should be a draw
+[19:56:58] grzybozbur: it should?
+[19:57:13] inter-temporal: (25.Kxe1) if white wants a draw, it should be a draw
+[19:57:43] inter-temporal: (25.Kxe1) he said he's too tired. so probably no gonna grind it out. sadly
+[19:57:43] whenrooksfly: 25. maybe White is better but I was happy with a draw 1 hr ago
+[19:57:58] pineapplechiffoncake: gg
+[19:58:14] inter-temporal: lsb position to restrict N
+[19:58:29] inter-temporal: gg
+[19:58:44] grzybozbur: why draw here?
+[19:58:59] whenrooksfly: tired
+[19:58:59] sylvlondon: I don't know, WHite is in the driver seat
+[19:59:14] inter-temporal: moving is super stressful
+[19:59:14] grzybozbur: fair enough
+[19:59:29] whenrooksfly: I should play some more moves but I planned to repeat after 3..g6 if you let me
+[20:00:00] sylvlondon: I played Re8 too quickly ...
+[20:00:15] whenrooksfly: 22..Rc2 Rec1 I thought was fine
+[20:00:30] sylvlondon: completely missed Kf8
+[20:00:45] sylvlondon: Kf1
+[20:01:46] inter-temporal: just don't forget which boxes have your chess sets and opening books. :)
+[20:01:46] sylvlondon: I looked quickly at this option to repeat and looks like 0-0 is suboptimal
+[20:02:16] whenrooksfly: yeah, I think the best line is 5..Nh5
+[20:02:31] whenrooksfly: pretty sure Gawain gives it in his KID course
+[20:02:46] sylvlondon: yes but there is the H4 h5
+[20:03:02] whenrooksfly: yeah but I can do the same repetition again
+[20:04:48] sylvlondon: Ok will look at gawain KID course. I have the line with h4 h5 Qd2 f3 etc ... but quite new to this Nb5 Nc3 idea ...
+[20:05:03] whenrooksfly: I used to play h4-h5 stuff but I think Black is doing well in some lines
+[20:05:19] whenrooksfly: so you can include Nb5-Nc3 to confuse your opponent with move orders
+[20:06:04] sylvlondon: Yep, I quickly look at it before the game as I saw you played this but didn't have the time to understand the nuances.
+[20:06:19] whenrooksfly: 1. d4 Nf6 2. Nc3 d5 3. Bf4 g6 4. Nb5 Na6 5. e3 Bg7 6. Nc3 Nb8 7. Nb5 Na6 8. h4 h5 9. Nc3 Nb8 10. Nb5 Na6 11. Nf3 O-O 12. Nc3 Nb8 13. Nb5 Na6
+[20:06:34] whenrooksfly: and then just choose one of the positions with the knight on b5 or c3 to play
+[20:07:20] whenrooksfly: I don't understand the nuances, I just try to get something my opponent hasn't seen before
+[20:07:35] sylvlondon: tnx. Is it something known or in a course ?
+[20:07:35] whenrooksfly: except that Bxa6 bxa6 is easier to play for White
+[20:08:21] whenrooksfly: I've done Simon Williams', Neimann, and Narotdisky's and I don't think it is in there (although its been a while so idk if they updated it)
+[20:08:36] whenrooksfly: not sure about Canty or Alex Banzea or etc.
+[20:10:38] sylvlondon: ok tnx and congrats for winning the lonewolf
+[20:11:09] whenrooksfly: Thanks for the game and message!
