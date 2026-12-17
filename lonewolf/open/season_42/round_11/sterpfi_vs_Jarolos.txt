@@ -1,0 +1,17 @@
+Lichess game chat log
+Game      : https://lichess.org/O95VFptj
+White     : sterpfi
+Black     : jarolos
+Time      : 30+30
+Captured  : 2026-12-17 21:46:39 UTC
+Game ended : 2026-12-17 20:26:31 UTC
+Messages  : 7
+────────────────────────────────────────────────────────────
+
+[20:15:35] inter-temporal: (21.Qxh8) update my file: after 7.e5  is ...Ne8
+[20:17:07] inter-temporal: (21.Qxh8) looks like super sharp lines, even while following the book moves
+[20:18:08] inter-temporal: (21...Nd5) or 6...c5 looks even better
+[20:27:17] sterpfi: I think 7...Na6 is the main move
+[20:27:32] sterpfi: sorry 6...Na6
+[20:28:49] sterpfi: Oh... 14...Re8 I completely missed that move
+[20:58:30] inter-temporal: gg
