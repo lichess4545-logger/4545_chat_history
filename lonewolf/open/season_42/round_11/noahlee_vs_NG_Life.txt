@@ -1,0 +1,88 @@
+Lichess game chat log
+Game      : https://lichess.org/r7EgNFue
+White     : noahlee
+Black     : ng_life
+Time      : 30+30
+Captured  : 2026-12-20 22:16:32 UTC
+Game ended : 2026-12-20 20:56:31 UTC
+Messages  : 78
+────────────────────────────────────────────────────────────
+
+[19:44:00] ng_life: with 4. e3 we're already off the main line of the Chigorin, which is cxd5 bxf3 gxf3 Qxd5 nc3 bb4
+[19:46:16] ng_life: after 5. dxe5 I'm not confident in my memory, it could be d4, nxe5, or bb4
+[19:48:02] ng_life: I guess 5... d4 exd bxf3 gxf bb4 nc3 Qxd4 Qxd4 nxd4 I'm down a pawn but ready for O-O-O and threatening nc2+
+[19:57:23] ng_life: 6. be2 okay that looks very wrong, let's stop and assess here.
+[19:58:24] ng_life: 6... bb4 bd2 only way to block dxe! now bxe3 not possible?
+[19:59:12] ng_life: 6. be2 is not how you play the
+[19:59:27] ng_life: Chigorin
+[20:01:29] ng_life: I guess 7. kf1 looks reasonable here, considering he plays be2 to castle O-O safely it's a big concession. Black advantage?
+[20:01:59] ng_life: In the Chigorin white often plays gxf3 when I take the knight and keeps his king in the center
+[20:10:35] ng_life: 10... Qxc4 if bxc6 Qxc6 bxb4 I have Qxh1
+[20:12:07] ng_life: 11... Qxc6 black should be winning here I guess?
+[20:13:08] ng_life: 13. Qg4+ (facepalm) what a terrible blunder by me!
+[20:14:54] ng_life: (14) uno reverse card, black is now dead lost, but I'll try to get some play against his exposed king (somehow)
+[20:22:14] ng_life: 16... rd3 too bad he didn't blunder with Qb4, I'll keep trying to bait blunders
+[20:32:37] ng_life: (31) I'm dead lost, and I'm not sure how to generate counterplay here
+[20:33:07] ng_life: (31) for now I'll push and play kb6, but it's looking over
+[20:47:05] ng_life: (41) still dead lost, can't find any tricks. For now I'll try to play f4 against the pinned pawn I guess...?
+[20:48:21] ng_life: 42. ke3 makes sense, f4 not possible.
+[20:50:08] ng_life: 43. kf4 seems kind of hurried, but it doesn't matter. I guess he wants to wrap things up quickly and feels he can trade for the b pawn
+[20:51:39] ng_life: (46) nd5+ looks reasonable for white?
+[20:52:58] ng_life: I guess he'll just play rxb2 when I push and he can win the knight + 2 pawns endgame very easily with his king over there
+[20:55:30] ng_life: (49) offer a draw to distract him while he has 1 minute on clock, my masterplan comes into effect.
+[20:56:31] grzybozbur: please explain?!
+[20:56:47] noahlee: i didnt know how to meet Rc2 threat
+[20:57:02] grzybozbur: doesn't seem like a big threat
+[20:57:02] noahlee: pls explain
+[20:57:17] grzybozbur: just push the h pawn
+[20:57:17] ng_life: because look let's say you play h4
+[20:57:17] ng_life: yes
+[20:57:17] grzybozbur: rc2 rg1-b1
+[20:57:32] noahlee: h4 Rc2 Rg1?
+[20:57:32] noahlee: b2?
+[20:57:32] grzybozbur: yes
+[20:57:47] grzybozbur: rb1
+[20:57:47] ng_life: yes that's what I thought too @Grzybozbur
+[20:58:02] grzybozbur: then sac the rook
+[20:58:02] noahlee: okay maybe I stopped calculating ability in time pressure rip
+[20:58:02] noahlee: I knew it was winning for white i just thought id blunder and lose
+[20:58:18] ng_life: I played horribly and did not deserve this draw
+[20:58:33] noahlee: no you did deserve it
+[20:58:33] noahlee: bc you fought rly well
+[20:58:33] noahlee: 0-0-0 was just unfortunate
+[20:58:48] ng_life: @noahlee not sure if you agree, but I think 6. be2 is a mistake for white and then I had a great position, but I blundered a piece immediate
+[20:58:48] noahlee: I had no idea what to do against a chigorin btw i was just improving
+[20:59:03] ng_life: O-O-O was really bad because I had 24 mins on clock and big time advantage, and I played immediately and blundered
+[20:59:03] noahlee: improvising
+[20:59:18] noahlee: honestly you're speed chess ratings are impressive tho
+[20:59:33] noahlee: ig it's just so different in classical maybe
+[20:59:33] ng_life: If I think for 5 minutes and blunder I can forgive myself, to blunder in 1 second move with 24 mins is really bad
+[21:00:04] noahlee: on my side not converting an endgame up a piece is very unfortunate
+[21:00:19] ng_life: I thought you played well the whole time and just agreeing to a draw was wrong, before that all your moves seemed winning
+[21:00:34] noahlee: Ah i appreciate it
+[21:00:49] noahlee: weren't you better out of the opening?
+[21:00:49] ng_life: and ty @noahlee, you're impressive too :)
+[21:00:49] ng_life: Yes @noahlee
+[21:00:49] noahlee: ty ggs
+[21:00:49] ng_life: with 6. be2 is wrong I think definitely
+[21:01:04] noahlee: ed4 maybe?
+[21:01:19] noahlee: I was confused after Bf3 Nxd4
+[21:01:19] noahlee: Qc3 maybe
+[21:01:19] ng_life: Chigorin white often keeps king in center and plays gxf3 when I take the night
+[21:01:35] ng_life: instead of 6. be2 I think you can
+[21:01:50] noahlee: Oh I didn't know that was a standard theme against the chigorin
+[21:01:50] noahlee: good to know
+[21:02:05] ng_life: exd bb4 nc3 bxf3 gxf3 Qxd4 Qxd4 nxd4 and I am down a pawn but with some compensation
+[21:02:35] ng_life: because I'm ready to castle O-O-O and threatening nc2+
+[21:02:35] ng_life: white should be a bit better there
+[21:02:35] noahlee: Ah interesting
+[21:02:51] ng_life: and maybe you have something better but that's what I was calc'ing
+[21:02:51] noahlee: Practically maybe it's a challenging way to play tho
+[21:03:06] noahlee: I g2g thanks for the game and also postgame analysis was fun
+[21:03:06] ng_life: good game
+[21:03:06] noahlee: GL in the rest of your league games
+[21:03:06] ng_life: thank you too
+[21:03:06] ng_life: this was the last round I think
+[21:03:21] ng_life: let's turn on engine and see if my line on move 6 is correct
+[21:04:52] ng_life: the line I gave is fine, white has many options, surprisingly be2 is also fine
+[21:05:07] ng_life: ah engines always say everything is a draw
