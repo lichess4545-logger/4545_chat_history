@@ -1,0 +1,30 @@
+Lichess game chat log
+Game      : https://lichess.org/Z0OxlCAl
+White     : acebulf
+Black     : passedpawn22
+Time      : 20+20
+Captured  : 2026-12-27 01:56:42 UTC
+Game ended : 2026-12-27 00:36:33 UTC
+Messages  : 20
+────────────────────────────────────────────────────────────
+
+[00:02:58] acebulf: (3.f5) I am trying an aggressive play for the centre
+[00:02:58] acebulf: (5.Bxa7) I don't see the pertinence of c6, even without the hanging pawn
+[00:02:58] acebulf: (6...e5) what am I missing here?
+[00:02:58] acebulf: (9.d4) Black is running out of space
+[00:05:16] acebulf: (10.Bb3) I can't pawn push e4 before moving my king out of the way
+[00:10:36] acebulf: (11.Nd3) It's really too bad this isn't a 90+30 match because the position is very interesting
+[00:22:02] acebulf: (15.h3) time pressure error here, Ng3 wins the exchange
+[00:36:48] goldenretrieverchess: ggs
+[00:44:39] passedpawn22: yeah 15...Ng3 would have equalized materially, but I still need to find a way to activate the bishop and a8 knight to get anywhere
+[00:44:54] passedpawn22: I saw that right after 15...f6 and was kicking myself
+[00:45:25] acebulf: I think we were both time pressure by then
+[00:47:42] passedpawn22: I was looking to attack center from the flank with the bishops. Completely overlooked the hanging pawn!
+[00:49:28] passedpawn22: 6...e5 was intentional, trying to play a some gambit style and get some open lines with some piece play
+[00:52:30] acebulf: it did constrain the position a bit, but I think (8...g5) also gave up control of that side of the board b/c no pressure can be put on f5
+[00:53:16] acebulf: I noticed the space advantage and pressed that, though Ne4 and castles gave me some problems
+[00:58:05] passedpawn22: honestly you played really solid, the computer analysis confirms what I was feeling through the match. Slow grind to a winning endgame.
+[00:58:20] passedpawn22: My white bishop was just useless
+[01:02:08] acebulf: yeah the position was clogged
+[01:05:26] passedpawn22: 4...e6 was the better way to activate the dark square bishop and strike against the f5 chain
+[01:10:02] passedpawn22: Good game! I've been trying to play more 960, leads to some interesting positions!
